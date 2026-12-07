@@ -2,9 +2,13 @@
 
 Курсовой проект по разработке веб-приложения для автоматизации учета успеваемости и посещаемости в колледже.
 
+## Живая демонстрация
+Сайт развернут и доступен по ссылке:
+**http://ucheb.alwaysdata.net**
+
 ## Стек технологий
 *   **Backend:** PHP 8.x, Laravel 11
-*   **База данных:** SQLite
+*   **База данных:** SQLite (локально) / MySQL (на хостинге)
 *   **Frontend:** HTML5, CSS3, Vanilla JavaScript (AJAX)
 *   **Тестирование:** PHPUnit (9 автотестов), Bruno (API)
 
@@ -14,18 +18,23 @@
 *   Формирование ведомостей и экспорт в Excel.
 *   Разграничение прав доступа (Роли: Преподаватель и Студент).
 
-## Установка и запуск
+## Установка и запуск (локально)
+
 1. Клонируйте репозиторий:
-   git clone https://github.com/kirillsuksin47-afk/college-system.git
+git clone https://github.com/kirillsuksin47-afk/college-system.git
+
 2. Установите зависимости:
-   composer install
+composer install
+
 3. Создайте файл конфигурации:
-   cp .env.example .env
-   php artisan key:generate
+cp .env.example .env
+php artisan key:generate
+
 4. Выполните миграции и заполните базу тестовыми данными:
-   php artisan migrate:fresh --seed
+php artisan migrate:fresh --seed
+
 5. Запустите локальный сервер:
-   php artisan serve
+php artisan serve
 
 **Логины для входа:**
 *   Преподаватель: teacher / 123
